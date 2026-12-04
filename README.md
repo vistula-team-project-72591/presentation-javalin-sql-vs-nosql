@@ -38,7 +38,7 @@ Faculty of Computer Science, Vistula University. Track: **basic (grade 3.0)**, o
 |---|---|
 | GitHub repository | [URL of this repository](https://github.com/vistula-team-project-72591/presentation-javalin-sql-vs-nosql) |
 | YouTube recording | [URL of the YouTube video](https://youtu.be/mrX0KrEZTm4) |
-| PowerPoint (.pptx) | [presentation.pptx](presentation.pptx)|
+| PowerPoint (.pptx) | [presentation.pptx](https://github.com/vistula-team-project-72591/presentation-javalin-sql-vs-nosql/blob/main/presentation.pptx) |
 | PDF (optional) | [presentation.pdf](presentation.pdf) |
 
 ## Learning objectives
