@@ -20,8 +20,8 @@ the web layer written with Javalin, and the persistence layer, where a relationa
 
 | Student | Student ID | GitHub username |
 |---|---|---|
-| Pavlo Budko | 72591 | TODO |
-| Leonid Bohdanov | 73179 | TODO |
+| Pavlo Budko | 72591 | vistula-team-project-72591 |
+| Leonid Bohdanov | 73179 | vistula-team-project-73179 |
 
 Faculty of Computer Science, Vistula University. Track: **basic (grade 3.0)**, one shared presentation and one shared recording per team.
 
@@ -29,16 +29,16 @@ Faculty of Computer Science, Vistula University. Track: **basic (grade 3.0)**, o
 
 | Author | Contribution and relevant Git history |
 |---|---|
-| Pavlo Budko (72591) | TODO |
-| Leonid Bohdanov (73179) | TODO |
+| Pavlo Budko (72591) | Video: creation and editing of the recording, narration (voice-over), and publication on YouTube. Research and collection of official documentation and sources. Repository setup and README. |
+| Leonid Bohdanov (73179) | Full creation of the presentation: slides, structure, diagrams and speaker notes (`presentation.pptx`). |
 
 ## Links
 
 | Item | Link |
 |---|---|
-| GitHub repository | TODO: URL of this repository |
-| YouTube recording | TODO: URL of the YouTube video |
-| PowerPoint (.pptx) | [presentation.pptx](presentation.pptx), TODO: direct GitHub URL of the file |
+| GitHub repository | [URL of this repository](https://github.com/vistula-team-project-72591/presentation-javalin-sql-vs-nosql) |
+| YouTube recording | [URL of the YouTube video](https://youtu.be/mrX0KrEZTm4) |
+| PowerPoint (.pptx) | [presentation.pptx](presentation.pptx), [direct GitHub URL of the file](https://github.com/vistula-team-project-72591/presentation-javalin-sql-vs-nosql/blob/main/presentation.pptx) |
 | PDF (optional) | [presentation.pdf](presentation.pdf) |
 
 ## Learning objectives
@@ -55,27 +55,27 @@ After the presentation the audience can:
 Estimated from the narration script at about 125 words per minute. **Replace with the real times of the final recording.**
 
 - 00:00 Slide 1: Title
-- 01:04 Slide 2: What you will learn
-- 02:43 Slide 3: The problem: a REST API with storage
-- 04:52 Slide 4: Javalin at a glance
-- 07:08 Slide 5: Setup and Hello World
-- 09:16 Slide 6: Routes and handlers
-- 11:36 Slide 7: Request lifecycle and error handling
-- 13:52 Slide 8: JSON and validation
-- 16:14 Slide 9: Layers with manual wiring
-- 18:34 Slide 10: Javalin vs an annotation-driven framework
-- 20:42 Slide 11: Testing and packaging
-- 22:50 Slide 12: Part 2: SQL vs NoSQL
-- 24:15 Slide 13: The relational model
-- 26:34 Slide 14: The document model (MongoDB)
-- 28:55 Slide 15: The same question in both models
-- 31:04 Slide 16: Consistency and transactions
-- 33:15 Slide 17: Schema change and scaling
-- 35:18 Slide 18: Which one should we choose?
-- 37:33 Slide 19: One API, swappable persistence
-- 39:50 Slide 20: Common mistakes
-- 42:00 Slide 21: Summary
-- 44:03 Slide 22: References and questions
+- 01:02 Slide 2: What you will learn
+- 02:35 Slide 3: The problem: a REST API with storage
+- 04:25 Slide 4: Javalin at a glance
+- 06:20 Slide 5: Setup and Hello World
+- 08:08 Slide 6: Routes and handlers
+- 10:17 Slide 7: Request lifecycle and error handling
+- 12:19 Slide 8: JSON and validation
+- 14:23 Slide 9: Layers with manual wiring
+- 16:16 Slide 10: Javalin vs an annotation-driven framework
+- 18:20 Slide 11: Testing and packaging
+- 20:14 Slide 12: Part 2: SQL vs NoSQL
+- 21:34 Slide 13: The relational model
+- 23:39 Slide 14: The document model (MongoDB)
+- 25:43 Slide 15: The same question in both models
+- 27:32 Slide 16: Consistency and transactions
+- 29:38 Slide 17: Schema change and scaling
+- 31:26 Slide 18: Which one should we choose?
+- 33:24 Slide 19: One API, swappable persistence
+- 35:31 Slide 20: Common mistakes
+- 37:43 Slide 21: Summary
+- 39:38 Slide 22: References and questions
 
 ## Repository contents
 
