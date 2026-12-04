@@ -1,4 +1,4 @@
-# Speaker notes (narration script)
+# Speaker notes
 
 The same text is stored in the speaker notes of `presentation.pptx`, slide by slide.
 
