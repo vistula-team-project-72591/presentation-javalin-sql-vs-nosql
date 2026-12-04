@@ -52,8 +52,6 @@ After the presentation the audience can:
 
 ## Contents and timestamps
 
-Estimated from the narration script at about 125 words per minute. **Replace with the real times of the final recording.**
-
 - 00:00 Slide 1: Title
 - 01:02 Slide 2: What you will learn
 - 02:35 Slide 3: The problem: a REST API with storage
