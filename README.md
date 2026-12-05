@@ -23,7 +23,7 @@ the web layer written with Javalin, and the persistence layer, where a relationa
 | Pavlo Budko | 72591 | vistula-team-project-72591 |
 | Leonid Bohdanov | 73179 | vistula-team-project-73179 |
 
-Faculty of Computer Science, Vistula University. Track: **basic (grade 3.0)**, one shared presentation and one shared recording per team.
+Faculty of Computer Science, Vistula University. Track: **basic**, one shared presentation and one shared recording per team.
 
 ### Individual contributions
 
