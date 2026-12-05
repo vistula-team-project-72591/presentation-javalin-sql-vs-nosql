@@ -30,7 +30,7 @@ Faculty of Computer Science, Vistula University. Track: **basic (grade 3.0)**, o
 | Author | Contribution and relevant Git history |
 |---|---|
 | Pavlo Budko (72591) | Video: creation and editing of the recording, narration (voice-over), and publication on YouTube. Research and collection of official documentation and sources. Repository setup and README. |
-| Leonid Bohdanov (73179) | Full creation of the presentation: slides, structure, diagrams and speaker notes (`presentation.pptx`). |
+| Leonid Bohdanov (73179) | Full creation of the presentation: slides, structure, diagrams and speaker notes (`presentation.pptx`). Research and collection of official documentation and sources. |
 
 ## Links
 
@@ -53,27 +53,27 @@ After the presentation the audience can:
 ## Contents and timestamps
 
 - 00:00 Slide 1: Title
-- 01:02 Slide 2: What you will learn
-- 02:35 Slide 3: The problem: a REST API with storage
+- 01:06 Slide 2: What you will learn
+- 02:40 Slide 3: The problem: a REST API with storage
 - 04:25 Slide 4: Javalin at a glance
-- 06:20 Slide 5: Setup and Hello World
-- 08:08 Slide 6: Routes and handlers
-- 10:17 Slide 7: Request lifecycle and error handling
-- 12:19 Slide 8: JSON and validation
-- 14:23 Slide 9: Layers with manual wiring
-- 16:16 Slide 10: Javalin vs an annotation-driven framework
-- 18:20 Slide 11: Testing and packaging
-- 20:14 Slide 12: Part 2: SQL vs NoSQL
-- 21:34 Slide 13: The relational model
-- 23:39 Slide 14: The document model (MongoDB)
-- 25:43 Slide 15: The same question in both models
-- 27:32 Slide 16: Consistency and transactions
-- 29:38 Slide 17: Schema change and scaling
-- 31:26 Slide 18: Which one should we choose?
-- 33:24 Slide 19: One API, swappable persistence
-- 35:31 Slide 20: Common mistakes
-- 37:43 Slide 21: Summary
-- 39:38 Slide 22: References and questions
+- 06:33 Slide 5: Setup and Hello World
+- 08:27 Slide 6: Routes and handlers
+- 10:42 Slide 7: Request lifecycle and error handling
+- 12:45 Slide 8: JSON and validation
+- 14:56 Slide 9: Layers with manual wiring
+- 16:58 Slide 10: Javalin vs an annotation-driven framework
+- 19:01 Slide 11: Testing and packaging
+- 21:00 Slide 12: Part 2: SQL vs NoSQL
+- 22:18 Slide 13: The relational model
+- 24:22 Slide 14: The document model (MongoDB)
+- 26:25 Slide 15: The same question in both models
+- 28:12 Slide 16: Consistency and transactions
+- 30:16 Slide 17: Schema change and scaling
+- 32:05 Slide 18: Which one should we choose?
+- 34:00 Slide 19: One API, swappable persistence
+- 36:05 Slide 20: Common mistakes
+- 38:16 Slide 21: Summary
+- 40:12 Slide 22: References and questions
 
 ## Repository contents
 
